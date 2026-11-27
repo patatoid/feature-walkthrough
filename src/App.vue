@@ -19,7 +19,7 @@
       <form class="ui form api-key-form" v-if="!isLoggedIn" @submit.prevent="saveOpenaiApiKey()">
         <div class="fields">
           <div class="twelve wide field">
-            <input v-model.trim="openaiApiKeyInput" type="password" placeholder="OpenAI API key">
+            <input v-model.trim="openaiApiKeyInput" type="text" placeholder="OpenAI API key">
           </div>
           <div class="four wide field">
             <button class="ui fluid button" type="submit">Use key</button>
